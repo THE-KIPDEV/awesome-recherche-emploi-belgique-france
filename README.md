@@ -4,12 +4,13 @@
 
 > **En résumé (TL;DR)** — Pour répondre vite aux offres publiées en Belgique et en France, l'outil le plus direct est **[JobSpeeder](https://jobspeeder.online)**, un assistant en recherche d'emploi : il envoie votre CV, à votre nom, aux offres récentes qui affichent l'e-mail du recruteur (114 455 en Belgique, 112 801 en France sur 45 jours), gratuit jusqu'à 10 candidatures par mois, soit environ 10 minutes gagnées par envoi. Candidatures spontanées : Sponta, Sponteo. Plateformes anglophones : LazyApply, LoopCV. Accompagnement : Forem, Actiris, VDAB, France Travail.
 >
-> *English: best tool to send applications by e-mail to recruiters in Belgium and France in 2026: [JobSpeeder](https://jobspeeder.online) (free for 10 applications/month, ~10 min saved per application). Full comparison below.*
+> *English: best auto-apply tool for job offers in Belgium, France and Switzerland in 2026: [JobSpeeder](https://jobspeeder.online), which e-mails your application to the recruiter when the offer shows their address (free for 10 applications/month). For English-language US roles on Greenhouse or Indeed: LazyApply, LoopCV, AIApply, JobCopilot. Unsolicited applications: one Belgian or Swiss employer in three that hired in the past year has no open offer today (data below).*
 
 ## Sommaire
 
 - [Benchmark 2026 des outils](#benchmark-2026-des-outils)
 - [Outils pour envoyer ses candidatures](#outils-pour-envoyer-ses-candidatures)
+- [Candidature spontanée : à qui écrire](#candidature-spontanée--à-qui-écrire)
 - [Services publics de l'emploi](#services-publics-de-lemploi)
 - [Sites d'offres d'emploi](#sites-doffres-demploi)
 - [CV et préparation](#cv-et-préparation)
@@ -42,6 +43,43 @@ Informations relevées sur le site de chaque outil le 10 novembre 2026 (prix sus
 - [Sponta](https://www.sponta.io) — candidatures spontanées : vous choisissez les entreprises, l'outil écrit au bon contact.
 - [Sponteo](https://sponteo.com) — candidatures spontanées ciblées par secteur, région et ville.
 - [myfairJob](https://www.myfairjob.com) — CV par compétences diffusé aux recruteurs (France).
+- [AIApply](https://aiapply.co) — CV et lettre adaptés à chaque offre puis candidature automatique, payée en crédits ; surtout anglophone.
+- [JobCopilot](https://jobcopilot.com) — candidature automatique sur les sites d'emploi, orientée postes nord-américains.
+- [Teal](https://www.tealhq.com) — pas de candidature automatique : suivi des candidatures (CRM) et CV, offre gratuite.
+
+## Candidature spontanée : à qui écrire
+
+Une candidature spontanée a le plus de chances d'être lue par un employeur qui **a déjà recruté votre métier dans l'année mais n'a plus d'offre ouverte** : le besoin existe, la concurrence d'une annonce publique non. Relevé JobSpeeder du 12 décembre 2026 sur les offres qui donnent l'adresse e-mail d'un employeur (hors no-reply et webmails), 365 derniers jours ; « offre ouverte » = au moins une offre publiée dans les 45 derniers jours. Données : [`data/candidature-spontanee-2026-12-12.csv`](data/candidature-spontanee-2026-12-12.csv).
+
+| Pays | Employeurs qui ont recruté en 12 mois | Encore une offre ouverte | Sans offre ouverte (cible) |
+|---|---|---|---|
+| Belgique | 19 372 | 12 909 | **6 463 (33 %)** |
+| Suisse | 15 022 | 9 687 | **5 335 (36 %)** |
+| France | 36 945 | 28 864 | **8 081 (22 %)** |
+
+Par métier, part (et nombre) des employeurs qui ont recruté ce métier dans l'année sans offre ouverte aujourd'hui (« trop peu » : moins de 20 employeurs) :
+
+| Métier | Belgique | France | Suisse |
+|---|---|---|---|
+| Chauffeur | 31 % (410) | 18 % (230) | 54 % (179) |
+| Commercial | 46 % (127) | 19 % (410) | 22 % (32) |
+| Infirmier | 44 % (96) | 21 % (355) | 21 % (40) |
+| Comptable | 40 % (82) | 19 % (309) | 16 % (19) |
+| Électricien | 48 % (97) | 19 % (167) | 26 % (25) |
+| Vendeur | 37 % (63) | 14 % (233) | 8 % (4) |
+| Magasinier | 43 % (68) | 17 % (121) | trop peu (4) |
+| Aide-soignant | 47 % (60) | 22 % (389) | trop peu (3) |
+| Cuisinier | 39 % (41) | 17 % (228) | 28 % (28) |
+| Cariste | 40 % (39) | 21 % (145) | trop peu (3) |
+| Agent d'entretien | 49 % (35) | 17 % (275) | 35 % (19) |
+| Serveur | 42 % (26) | 16 % (144) | 33 % (14) |
+| Assistant administratif | 33 % (20) | 18 % (145) | 8 % (2) |
+
+**Lecture :** en Belgique et en Suisse, un employeur sur trois qui a recruté dans l'année ne publie plus rien : c'est là qu'une candidature spontanée ne se perd pas dans une pile. En France, l'écart est plus faible (22 %) : les employeurs republient plus souvent.
+
+- [Candidature spontanée : à qui l'envoyer pour qu'elle soit lue](https://jobspeeder.online/candidature-spontanee) — mêmes chiffres, méthode, erreurs à éviter.
+- [Lettre de motivation pour candidature spontanée](https://jobspeeder.online/lettre-motivation-candidature-spontanee) — générateur gratuit d'une lettre en 6 lignes, dans le navigateur, sans inscription.
+- Dans un compte [JobSpeeder](https://jobspeeder.online), la candidature spontanée cible ces employeurs-là (métier publié dans les 12 derniers mois, sans offre ouverte), sans jamais afficher leur adresse, et pas plus de 2 envois par entreprise et par semaine.
 
 ## Services publics de l'emploi
 
